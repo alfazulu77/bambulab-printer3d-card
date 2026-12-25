@@ -1,13 +1,17 @@
-# Stampa3D+ / Printer3D+ card
+# Stampa3D+ per Bambu Lab / Printer3D+ for Bambu Lab
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.10%2B-03a9f4)
-![Versione](https://img.shields.io/badge/versione-1.0.0-orange)
+![Versione](https://img.shields.io/badge/versione-1.0.1-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 **🇮🇹 [Italiano](#-italiano) · 🇬🇧 [English](#-english)**
 
-![Printer3D+ card](images/preview.png)
+> ⚠️ **Progetto indipendente e amatoriale.** Non esiste alcuna associazione con Bambu Lab: questa card non è affiliata, sponsorizzata, approvata o supportata da Bambu Lab. «Bambu Lab», «A1», «A1 mini» e «AMS lite» sono citati solo per indicare la compatibilità; i marchi appartengono ai rispettivi proprietari.
+>
+> ⚠️ **Independent hobby project.** There is no association with Bambu Lab: this card is not affiliated with, sponsored, endorsed or supported by Bambu Lab. “Bambu Lab”, “A1”, “A1 mini” and “AMS lite” are mentioned only to indicate compatibility; trademarks belong to their respective owners.
+
+![Printer3D+ for Bambu Lab](images/preview.png)
 
 ## 🇮🇹 Italiano
 
@@ -26,15 +30,15 @@ Una card per **Home Assistant** che disegna in 3D la tua **Bambu Lab A1** o **A1
 ### Installazione con HACS
 
 1. **HACS** → **⋮** → **Repository personalizzati**.
-2. Incolla `https://github.com/alfazulu77/printer3d-plus-card`, categoria **Dashboard**, **Aggiungi**.
-3. Cerca **Stampa3D+ / Printer3D+ card** e premi **Scarica**.
+2. Incolla `https://github.com/alfazulu77/bambulab-printer3d-card`, categoria **Dashboard**, **Aggiungi**.
+3. Cerca **Stampa3D+ per Bambu Lab** e premi **Scarica**.
 4. Ricarica la pagina (nell'app: chiudila e riaprila).
 
-HACS aggiunge da solo la risorsa `/hacsfiles/printer3d-plus-card/printer3d-plus-card.js`.
+HACS aggiunge da solo la risorsa `/hacsfiles/bambulab-printer3d-card/printer3d-plus-card.js`.
 
 ### Installazione manuale
 
-1. Scarica [`printer3d-plus-card.js`](https://github.com/alfazulu77/printer3d-plus-card/raw/main/printer3d-plus-card.js).
+1. Scarica [`printer3d-plus-card.js`](https://github.com/alfazulu77/bambulab-printer3d-card/raw/main/printer3d-plus-card.js).
 2. Copialo in `/config/www/printer3d-plus-card.js`. Se `www` non esiste, creala e riavvia Home Assistant.
 3. **Impostazioni → Plance → ⋮ → Risorse → Aggiungi risorsa** (serve la *Modalità avanzata* nel profilo):
    - URL: `/local/printer3d-plus-card.js`
@@ -76,11 +80,11 @@ A **Home Assistant** card that draws your **Bambu Lab A1** or **A1 mini** in 3D 
 
 ### Install with HACS
 
-HACS → ⋮ → Custom repositories → `https://github.com/alfazulu77/printer3d-plus-card`, category **Dashboard**. Download **Stampa3D+ / Printer3D+ card** and reload the page.
+HACS → ⋮ → Custom repositories → `https://github.com/alfazulu77/bambulab-printer3d-card`, category **Dashboard**. Download **Stampa3D+ per Bambu Lab** and reload the page.
 
 ### Manual install
 
-1. Download [`printer3d-plus-card.js`](https://github.com/alfazulu77/printer3d-plus-card/raw/main/printer3d-plus-card.js) and copy it to `/config/www/printer3d-plus-card.js` (create `www` if missing, then restart Home Assistant).
+1. Download [`printer3d-plus-card.js`](https://github.com/alfazulu77/bambulab-printer3d-card/raw/main/printer3d-plus-card.js) and copy it to `/config/www/printer3d-plus-card.js` (create `www` if missing, then restart Home Assistant).
 2. **Settings → Dashboards → ⋮ → Resources → Add resource**: URL `/local/printer3d-plus-card.js`, type **JavaScript module**.
 3. Reload the page. After each update change the URL to `?v=2`, `?v=3`… Use only one of the two methods.
 
@@ -117,7 +121,7 @@ name: Bambu Lab A1
 | `light` `camera` `cover_image` | entità / entity | auto |
 | `extra`, `extra_title` | elenco / list: `entity` `name` `icon` | |
 
-Progetto indipendente, non affiliato a Bambu Lab. Il disegno è una versione semplificata delle stampanti. / Independent project, not affiliated with Bambu Lab. The drawing is a simplified version of the printers.
+Il disegno è una versione semplificata delle stampanti. / The drawing is a simplified version of the printers.
 
 Licenza MIT / MIT licence.
 
@@ -125,4 +129,5 @@ Licenza MIT / MIT licence.
 
 La versione installata si legge in fondo alla scheda **Info** della card. / The installed version is shown at the bottom of the **Info** tab.
 
+- **1.0.1** – nome con Bambu Lab e nota di non affiliazione / name with Bambu Lab and non-affiliation notice
 - **1.0.0** – prima versione / first version
